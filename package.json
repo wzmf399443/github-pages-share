@@ -13,7 +13,7 @@
 		"@types/node": "^20",
 		"esbuild": "^0.28.1",
 		"eslint": "^9",
-		"eslint-plugin-obsidianmd": "^0.4.0",
+		"eslint-plugin-obsidianmd": "^0.6.0",
 		"obsidian": "latest",
 		"tslib": "^2.6.0",
 		"typescript": "^5.5.0",
